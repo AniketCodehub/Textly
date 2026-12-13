@@ -1,0 +1,2 @@
+# Textly
+Textly text analyzer
